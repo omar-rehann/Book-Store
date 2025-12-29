@@ -52,5 +52,5 @@ Json Server/
 
 ### 1️⃣ Clone the repository
 ```bash
-git clone https://github.com/your-username/book-store.git
+git clone https://github.com/omar-rehann/book-store.git
 cd book-store
